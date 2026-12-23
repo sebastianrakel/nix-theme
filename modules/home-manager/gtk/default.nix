@@ -112,12 +112,11 @@ in
     gtk.enable = true;
     gtk.theme = {
       package = pkgs.adw-gtk3;
-      name = "adw-gtk3";
+      name = "adw-gtk3-dark";
     };
     gtk.gtk4.theme = config.gtk.theme;
 
     xdg.configFile = {
-      "gtk-3.0/gtk.css".text = finalCss;
       "gtk-4.0/gtk.css".text = finalCss;
     };
   };
